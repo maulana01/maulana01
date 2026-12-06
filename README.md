@@ -10,6 +10,7 @@ I've spent three years building Odoo 16–18 systems for automotive, healthcare,
 - **Token-authenticated REST API** for a garment company's sales orders and stock transfers
 - **[Restaurant admin dashboard](https://github.com/maulana01/admin.sansco)** (Remix + TypeScript): separate views for owner, cashier and kitchen, real-time paid-order alerts over Socket.IO, order filters by date and status, and Excel export
 - **[Kitchen app](https://github.com/maulana01/restaurant-frontend-chef-skripsi)** (React Native): live order queue for kitchen staff, built for my thesis
+- **[Restaurant backend](https://github.com/maulana01/restaurant-backend)** (Express + PostgreSQL): the REST API behind both apps, with order status flow, Socket.IO updates, and verified Tripay and Doku payment notifications
 
 The Odoo work is client code, so it isn't public. See [my portfolio](https://maulana01.github.io) for more.
 
