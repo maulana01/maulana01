@@ -14,7 +14,6 @@ I've spent three years building Odoo 16–18 systems for automotive, healthcare,
 The Odoo work is client code, so it isn't public. See [my portfolio](https://maulana01.github.io) for more.
 
 ### Currently
-- Building a React + TypeScript dashboard project
 - Taking a frontend bootcamp (JavaScript, CSS, React, Tailwind)
 
 ### Skills
